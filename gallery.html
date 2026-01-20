@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gallery — Drink Coffee</title>
+<link rel="stylesheet" href="css/styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- HEADER -->
+  <header class="header-pro">
+    <div class="header-inner container">
+      <div class="brand" onclick="location.href='index.html'">
+        <h1>Drink Coffee</h1>
+        <span class="subtitle">Café & Postres</span>
+      </div>
+
+    <nav class="nav-pro">
+      <a href="index.html" class="active">Menú</a>
+        <a href="about.html">Sobre Nosotros</a>
+        <a href="ourcoffee.html">Nuestro Café</a>
+        <a href="gallery.html">Galería</a>
+        <a href="contact.html">Contacto</a>
+    </nav>
+
+    <button class="menu-toggle" id="mobileMenuBtn">☰</button>
+  </div>
+</header>
+
+<div id="mobileNav" class="mobile-nav">
+  <a href="index.html">Menú</a>
+  <a href="about.html">About</a>
+  <a href="ourcoffee.html">Our Coffee</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="contact.html">Contacto</a>
+</div>
+
+
+<!-- =============================== -->
+<!--   HERO DE LA GALERÍA PRO        -->
+<!-- =============================== -->
+
+<section class="gallery-hero fade-in">
+  <div class="gallery-hero-content">
+    <h2>Galería Drink Coffee</h2>
+    <p>Momentos, sabores y diseño en nuestra cafetería.</p>
+  </div>
+</section>
+
+
+<!-- =============================== -->
+<!--      GALERÍA MASONRY PRO        -->
+<!-- =============================== -->
+
+<section class="section container fade-in">
+  <h3 class="section-title">Nuestra estética</h3>
+  <p class="lead">Así se vive la experiencia Drink Coffee.</p>
+
+  <div class="gallery-masonry">
+
+    <!-- FOTOS -->
+    <img src="img/cafeteria.jpg" class="gallery-img">
+    <img src="img/WhatsApp Image 2025-11-25 at 11.08.20.jpeg" class="gallery-img tall">
+    <img src="img/Capuchino.jpg" class="gallery-img">
+    <img src="img/tarta-l.jpg" class="gallery-img wide">
+    <img src="img/bob-c.jpg" class="gallery-img">
+    <img src="img/origen.webp" class="gallery-img tall">
+    <img src="img/chess.jpg" class="gallery-img wide">
+
+  </div>
+</section>
+
+
+<!-- =============================== -->
+<!--      LIGHTBOX PARA FOTOS        -->
+<!-- =============================== -->
+
+<div id="lightbox" class="lightbox">
+  <span id="closeLightbox" class="close-lightbox">&times;</span>
+  <img id="lightboxImg" src="">
+</div>
+
+
+<!-- FOOTER -->
+<footer class="footer-pro">
+  <div class="container footer-grid">
+    <div>
+      <h4>Drink Coffee</h4>
+      <p>© 2025 Todos los derechos reservados.</p>
+    </div>
+    <div>
+      <h4>Síguenos</h4>
+      <p>Instagram / Facebook / X</p>
+    </div>
+    <div>
+      <h4>Horario</h4>
+      <p>Lun - Dom: 8:00 - 21:00</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ----- LIGHTBOX -----
+const imgs = document.querySelectorAll('.gallery-img');
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightboxImg');
+const closeBtn = document.getElementById('closeLightbox');
+
+imgs.forEach(img => {
+  img.addEventListener('click', () => {
+    lightbox.style.display = 'flex';
+    lightboxImg.src = img.src;
+  });
+});
+
+closeBtn.addEventListener('click', () => {
+  lightbox.style.display = 'none';
+});
+</script>
+
+</body>

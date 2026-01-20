@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contacto — Drink Coffee</title>
+<link rel="stylesheet" href="css/styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- HEADER -->
+  <header class="header-pro">
+    <div class="header-inner container">
+      <div class="brand" onclick="location.href='index.html'">
+        <h1>Drink Coffee</h1>
+        <span class="subtitle">Café & Postres</span>
+      </div>
+
+
+
+    <nav class="nav-pro">
+       <a href="index.html" class="active">Menú</a>
+        <a href="about.html">Sobre Nosotros</a>
+        <a href="ourcoffee.html">Nuestro Café</a>
+        <a href="gallery.html">Galería</a>
+        <a href="contact.html">Contacto</a>
+    </nav>
+
+    <button class="menu-toggle" id="mobileMenuBtn">☰</button>
+  </div>
+</header>
+
+<div id="mobileNav" class="mobile-nav">
+  <a href="index.html">Menú</a>
+  <a href="about.html">About</a>
+  <a href="ourcoffee.html">Our Coffee</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="contact.html">Contacto</a>
+</div>
+
+
+<!-- =============================== -->
+<!--        HERO DE CONTACTO         -->
+<!-- =============================== -->
+
+<section class="contact-hero fade-in">
+  <div class="contact-hero-content">
+    <h2>Contáctanos</h2>
+    <p>Tu opinión hace crecer esta experiencia.</p>
+  </div>
+</section>
+
+
+<!-- =============================== -->
+<!--   INFO + FORMULARIO PRO         -->
+<!-- =============================== -->
+
+<section class="section container fade-in">
+  <h3 class="section-title">Estamos para ayudarte</h3>
+  <p class="lead">Déjanos tu mensaje y te responderemos lo antes posible.</p>
+
+  <div class="contact-pro-grid">
+
+    <!-- INFO CARD -->
+    <div class="contact-info-card slide-up">
+      <h4>Información</h4>
+
+      <div class="contact-info-item">
+        <img src="https://img.icons8.com/ios-filled/50/8d6e63/marker.png">
+        <p>Calle Emiliano Zapata #123, Ciudad de México</p>
+      </div>
+
+      <div class="contact-info-item">
+        <img src="https://img.icons8.com/ios-filled/50/8d6e63/phone.png">
+        <p>(55) 1234 5678</p>
+      </div>
+
+      <div class="contact-info-item">
+        <img src="https://img.icons8.com/ios-filled/50/8d6e63/new-post.png">
+        <p>contacto@drinkcoffee.com</p>
+      </div>
+
+      <h4>Horario</h4>
+      <p>Lunes - Domingo</p>
+      <p>8:00 AM – 9:00 PM</p>
+    </div>
+
+
+    <!-- FORM CARD -->
+    <form class="contact-form-pro slide-up" onsubmit="return false;">
+      <h4>Envíanos un mensaje</h4>
+
+      <input type="text" placeholder="Tu nombre" required>
+      <input type="email" placeholder="Tu email" required>
+      <textarea rows="5" placeholder="Escribe tu mensaje" required></textarea>
+
+      <button type="submit" class="btn-primary" onclick="alert('Mensaje enviado (simulado)')">
+        Enviar mensaje
+      </button>
+    </form>
+
+  </div>
+</section>
+
+
+<!-- =============================== -->
+<!--           MAPA PRO              -->
+<!-- =============================== -->
+
+<section class="map-section fade-in">
+  <h3 class="section-title">Encuéntranos aquí</h3>
+
+  <div class="map-container">
+
+    <!-- ⭐ IFRAME CORRECTO DE GOOGLE MAPS (FUNCIONAL) ⭐ -->
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.37376659829!2d-99.16769842490367!3d19.43562384149394!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1fecd92cbbbbb%3A0x870eba4d1aa01234!2sAngel%20de%20la%20Independencia!5e0!3m2!1ses!2smx!4v1234567890000"
+      width="100%"
+      height="100%"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy">
+    </iframe>
+
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer-pro">
+  <div class="container footer-grid">
+    <div>
+      <h4>Drink Coffee</h4>
+      <p>© 2025 Todos los derechos reservados.</p>
+    </div>
+    <div>
+      <h4>Síguenos</h4>
+      <p>Instagram / Facebook / X</p>
+    </div>
+    <div>
+      <h4>Horario</h4>
+      <p>Lun - Dom: 8:00 - 21:00</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
